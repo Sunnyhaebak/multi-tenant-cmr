@@ -1,0 +1,32 @@
+{
+  "app": {
+    "name": "SaaS CRM",
+    "description": "Multi-Tenant Customer Relationship Management"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "contacts": "Contacts",
+    "companies": "Companies",
+    "deals": "Deals",
+    "activities": "Activities",
+    "settings": "Settings"
+  },
+  "auth": {
+    "login": "Sign In",
+    "register": "Register",
+    "logout": "Logout",
+    "forgotPassword": "Forgot Password?"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "loading": "Loading...",
+    "noData": "No data found",
+    "confirm": "Are you sure?"
+  }
+}
